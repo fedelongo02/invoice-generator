@@ -1,5 +1,3 @@
-import { useTranslation } from "react-i18next";
-import Button from "./Button";
 import Input from "./Input";
 import styled from "styled-components";
 import { theme } from "../../../theme";
@@ -12,20 +10,32 @@ const CardContainer = styled.div`
   border-radius: 8px;
   padding: 1rem;
   background-color: ${theme.colors.background.surface};
-  width: 300px;
+  width: 200px;
 
   > div {
     display: block;
+    margin: 0;
+
+    > p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: ${theme.colors.text.secondary};
+    }
+
+    > input {
+      height: 30px;
+    }
   }
 `;
 
 export interface CardProps {
   content: string;
   inputType: "text" | "number" | "date";
+  value?: string | number | Date;
+  onChange: (value: string) => void;
 }
 
-const Card = ({ content, inputType }: CardProps) => {
-  const { t } = useTranslation();
+const Card = ({ content, inputType, value, onChange }: CardProps) => {
   return (
     <CardContainer>
       <div>
@@ -33,10 +43,10 @@ const Card = ({ content, inputType }: CardProps) => {
       </div>
 
       <div>
-        <Input type={inputType} />
-        <Button
-          label={t("common.add")}
-          onClick={() => alert("Button clicked!")}
+        <Input
+          type={inputType}
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
         />
       </div>
     </CardContainer>

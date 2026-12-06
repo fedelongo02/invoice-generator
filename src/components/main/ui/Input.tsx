@@ -6,9 +6,10 @@ const StyledInput = styled.input`
   border-radius: 4px;
   font-size: 1rem;
   border: none;
-  width: 200px;
+  box-sizing: border-box;
+  width: 100%;
   height: 30px;
-  margin-right: 0.5rem;
+  margin: 0;
   background-color: ${theme.colors.background.canvas};
 
   &:focus {
@@ -19,14 +20,27 @@ const StyledInput = styled.input`
 `;
 
 export interface InputProps {
-  onChange?: (event: React.ChangeEvent<HTMLInputElement>) => void;
   placeholder?: string;
   type: "text" | "number" | "date";
+  value?: string | number | Date;
+  onChange?: (event: React.ChangeEvent<HTMLInputElement>) => void;
 }
 
-const Input = ({ onChange, placeholder, type }: InputProps) => {
+const Input = ({ placeholder, type, value, onChange }: InputProps) => {
+  const formatValue = (val: string | number | Date | undefined) => {
+    if (val instanceof Date) {
+      return val.toISOString().split("T")[0];
+    }
+    return val ?? "";
+  };
+
   return (
-    <StyledInput type={type} placeholder={placeholder} onChange={onChange} />
+    <StyledInput
+      type={type}
+      placeholder={placeholder}
+      value={formatValue(value)}
+      onChange={onChange}
+    />
   );
 };
 
