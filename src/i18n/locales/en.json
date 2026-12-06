@@ -19,5 +19,26 @@
   "footer": {
     "title": "Invoice Generator",
     "copyright": "All rights reserved."
+  },
+  "invoice": {
+    "title": "Invoice",
+    "invoiceNumber": "Invoice Number",
+    "date": "Date",
+    "description": "Description",
+    "quantity": "Quantity",
+    "unitPrice": "Unit Price",
+    "amount": "Amount",
+    "subtotal": "Subtotal",
+    "taxRate": "Tax Rate (%)",
+    "taxAmount": "Tax Amount",
+    "total": "Total",
+    "input": {
+      "invoiceNumber": "Enter the invoice number",
+      "date": "Select the date",
+      "description": "Enter the description",
+      "quantity": "Enter the quantity",
+      "unitPrice": "Enter the unit price",
+      "taxRate": "Enter the tax rate"
+    }
   }
 }
