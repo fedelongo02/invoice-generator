@@ -1,0 +1,23 @@
+{
+  "common": {
+    "save": "Salva",
+    "cancel": "Annulla",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "add": "Aggiungi"
+  },
+  "validation": {
+    "required": "Questo campo è obbligatorio."
+  },
+  "navbar": {
+    "title": "Generatore di Fatture"
+  },
+  "header": {
+    "title": "Crea la tua fattura commerciale in un click",
+    "content": "Dimentica i fogli di calcolo complessi e le perdite di tempo. Inserisci i dati dei tuoi clienti e dei servizi, visualizza l'anteprima in tempo reale e scarica subito un PDF professionale pronto da inviare. Zero registrazioni, zero burocrazia."
+  },
+  "footer": {
+    "title": "Generatore di fatture.",
+    "copyright": "Tutti i diritti riservati."
+  }
+}

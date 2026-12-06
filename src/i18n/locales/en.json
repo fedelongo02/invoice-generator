@@ -1,0 +1,23 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add"
+  },
+  "validation": {
+    "required": "This field is required."
+  },
+  "navbar": {
+    "title": "Invoice Generator"
+  },
+  "header": {
+    "title": "Create Your Commercial Invoice in One Click",
+    "content": "Forget complex spreadsheets and time losses. Enter your customers' and services' data, view the real-time preview, and download a professional PDF ready to send. No registrations, no bureaucracy."
+  },
+  "footer": {
+    "title": "Invoice Generator",
+    "copyright": "All rights reserved."
+  }
+}
