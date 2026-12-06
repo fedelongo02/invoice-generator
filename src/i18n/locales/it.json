@@ -19,5 +19,26 @@
   "footer": {
     "title": "Generatore di fatture.",
     "copyright": "Tutti i diritti riservati."
+  },
+  "invoice": {
+    "title": "Fattura",
+    "invoiceNumber": "Numero Fattura",
+    "date": "Data",
+    "description": "Descrizione",
+    "quantity": "Quantità",
+    "unitPrice": "Prezzo Unitario",
+    "amount": "Importo",
+    "subtotal": "Totale Parziale",
+    "taxRate": "Aliquota Fiscale (%)",
+    "taxAmount": "Importo Tassa",
+    "total": "Totale",
+    "input": {
+      "invoiceNumber": "Inserisci il numero della fattura",
+      "date": "Seleziona la data",
+      "description": "Inserisci la descrizione",
+      "quantity": "Inserisci la quantità",
+      "unitPrice": "Inserisci il prezzo unitario",
+      "taxRate": "Inserisci l'aliquota fiscale"
+    }
   }
 }
