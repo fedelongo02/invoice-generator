@@ -19,9 +19,10 @@ const MainContentContainer = styled.div`
 
 interface MainContentProps {
   onAddItem: (item: any) => void;
+  onExportPDF?: () => void;
 }
 
-const MainContent = ({ onAddItem }: MainContentProps) => {
+const MainContent = ({ onAddItem, onExportPDF }: MainContentProps) => {
   const { t } = useTranslation();
 
   const [formValues, setFormValues] = useState({
@@ -103,6 +104,16 @@ const MainContent = ({ onAddItem }: MainContentProps) => {
       </div>
       <div>
         <Button label={t("common.add")} onClick={handleAddRow} />
+      </div>
+      <div>
+        <Button
+          label={t("common.download")}
+          onClick={() => {
+            if (onExportPDF) {
+              onExportPDF();
+            }
+          }}
+        />
       </div>
     </MainContentContainer>
   );

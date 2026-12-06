@@ -47,12 +47,27 @@ const AnteprimaContainer = styled.div`
 interface AnteprimaProps {
   items: any[];
   invoiceNumber: number;
+  pdfRef?: React.Ref<HTMLDivElement>;
 }
 
-const Anteprima = ({ items, invoiceNumber }: AnteprimaProps) => {
+const Anteprima = ({ items, invoiceNumber, pdfRef }: AnteprimaProps) => {
   const { t } = useTranslation();
+
+  const subtotalSum = items.reduce(
+    (acc, item) => acc + parseFloat(item.subtotal || 0),
+    0,
+  );
+  const taxSum = items.reduce(
+    (acc, item) => acc + parseFloat(item.taxAmount || 0),
+    0,
+  );
+  const grandTotal = items.reduce(
+    (acc, item) => acc + parseFloat(item.total || 0),
+    0,
+  );
+
   return (
-    <AnteprimaContainer>
+    <AnteprimaContainer ref={pdfRef}>
       <h2>
         {t("invoice.title")} N. {invoiceNumber}
       </h2>
@@ -83,6 +98,20 @@ const Anteprima = ({ items, invoiceNumber }: AnteprimaProps) => {
                 </td>
               </tr>
             ))}
+
+            {items.length > 0 && (
+              <tr className="total-row">
+                <td colSpan={3} style={{ textAlign: "right" }}>
+                  {t("invoice.total")}
+                </td>
+                <td>{subtotalSum.toFixed(2)} €</td>
+                <td>-</td>
+                <td>{taxSum.toFixed(2)} €</td>
+                <td>
+                  <strong>{grandTotal.toFixed(2)} €</strong>
+                </td>
+              </tr>
+            )}
           </tbody>
         </table>
       </div>

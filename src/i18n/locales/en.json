@@ -4,7 +4,8 @@
     "cancel": "Cancel",
     "delete": "Delete",
     "edit": "Edit",
-    "add": "Add"
+    "add": "Add",
+    "download": "Download"
   },
   "validation": {
     "required": "This field is required."

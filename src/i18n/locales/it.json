@@ -4,7 +4,8 @@
     "cancel": "Annulla",
     "delete": "Elimina",
     "edit": "Modifica",
-    "add": "Aggiungi"
+    "add": "Aggiungi",
+    "download": "Scarica"
   },
   "validation": {
     "required": "Questo campo è obbligatorio."

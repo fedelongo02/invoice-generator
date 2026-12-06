@@ -2,6 +2,7 @@ import styled from "styled-components";
 import MainContent from "./MainContent";
 import Anteprima from "./Anteprima";
 import { useState } from "react";
+import { useExport } from "../../hooks/useExport";
 
 const MainContainer = styled.main`
   display: flex;
@@ -21,6 +22,7 @@ export interface InvoiceItem {
 
 const Main = () => {
   const [items, setItems] = useState<InvoiceItem[]>([]);
+  const { toPDF, targetRef } = useExport("fattura.pdf");
 
   const [invoiceNumber] = useState(() =>
     Math.floor(100000 + Math.random() * 900000),
@@ -32,8 +34,12 @@ const Main = () => {
 
   return (
     <MainContainer>
-      <MainContent onAddItem={handleAddItem} />
-      <Anteprima items={items} invoiceNumber={invoiceNumber} />
+      <MainContent onAddItem={handleAddItem} onExportPDF={() => toPDF()} />
+      <Anteprima
+        items={items}
+        invoiceNumber={invoiceNumber}
+        pdfRef={targetRef}
+      />
     </MainContainer>
   );
 };
