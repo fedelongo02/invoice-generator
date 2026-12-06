@@ -1,6 +1,4 @@
-import type { DefaultTheme } from "styled-components";
-
-export const theme: DefaultTheme = {
+export const theme = {
   colors: {
     // Sfondi principali dell'interfaccia (Editor & Workspace)
     background: {
@@ -62,5 +60,11 @@ export const theme: DefaultTheme = {
     md: "0 4px 6px -1px rgba(15, 23, 42, 0.08), 0 2px 4px -2px rgba(15, 23, 42, 0.04)",
     sheet:
       "0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.1)", // Ombra realistica per il foglio A4
+  },
+
+  spacing: {
+    small: "0.5rem",
+    medium: "1rem",
+    large: "1.5rem",
   },
 };
