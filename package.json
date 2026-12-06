@@ -10,8 +10,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "i18n": "^0.15.4",
+    "i18next": "^27.2.11",
+    "lucide-react": "^1.88.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.3",
+    "react-to-pdf": "^3.2.2",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

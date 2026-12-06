@@ -1,0 +1,45 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "download": "Download"
+  },
+  "validation": {
+    "required": "This field is required."
+  },
+  "navbar": {
+    "title": "Invoice Generator"
+  },
+  "header": {
+    "title": "Create Your Commercial Invoice in One Click",
+    "content": "Forget complex spreadsheets and time losses. Enter your customers' and services' data, view the real-time preview, and download a professional PDF ready to send. No registrations, no bureaucracy."
+  },
+  "footer": {
+    "title": "Invoice Generator",
+    "copyright": "All rights reserved."
+  },
+  "invoice": {
+    "title": "Invoice",
+    "invoiceNumber": "Invoice Number",
+    "date": "Date",
+    "description": "Description",
+    "quantity": "Quantity",
+    "unitPrice": "Unit Price",
+    "amount": "Amount",
+    "subtotal": "Subtotal",
+    "taxRate": "Tax Rate (%)",
+    "taxAmount": "Tax Amount",
+    "total": "Total",
+    "input": {
+      "invoiceNumber": "Enter the invoice number",
+      "date": "Select the date",
+      "description": "Enter the description",
+      "quantity": "Enter the quantity",
+      "unitPrice": "Enter the unit price",
+      "taxRate": "Enter the tax rate"
+    }
+  }
+}
