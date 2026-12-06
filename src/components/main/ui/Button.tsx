@@ -8,7 +8,7 @@ const StyledButton = styled.button`
   padding: 0.5rem 1rem;
   border-radius: 0.25rem;
   cursor: pointer;
-  width: 80px;
+  width: 100px;
   height: 40px;
 
   &:hover {
